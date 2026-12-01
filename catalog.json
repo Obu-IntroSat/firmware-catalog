@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": 2,
+  "catalog_version": 3,
   "repositories": [
     {
       "name": "firmware-e_sbs_1.x",
@@ -70,6 +70,22 @@
         "flash_size": 16384,
         "sram_size": 4096,
         "source_sha": "7a3387bb48fd8ca948b34779ee383602b2a62594"
+      }
+    },
+    {
+      "name": "firmware-misc_urt_1.x",
+      "url": "https://github.com/Obu-IntroSat/firmware-misc_urt_1.x",
+      "description": "Прошивка модуля misc_urt серии 1.x",
+      "device": "STM32",
+      "file_pattern": "*.elf",
+      "target": {
+        "board": "misc_urt 1.x",
+        "mcu": "STM32F103C8T6",
+        "chip_ids": [1040],
+        "flash_start": 134217728,
+        "flash_size": 65536,
+        "sram_size": 20480,
+        "source_sha": "344b4f7a60dc82e2e77f32fc5662834d44cb9de5"
       }
     }
   ]
